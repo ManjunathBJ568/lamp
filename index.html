@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Lamp Login</title>
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="background"></div>
+    <div class="container">
+
+    <!-- Lamp Section -->
+
+    <section class="lamp-section">
+
+        <svg
+            class="lamp-svg"
+            viewBox="0 0 260 620">
+
+            <!-- Ceiling Wire -->
+
+            <line
+                class="ceiling-wire"
+                x1="130"
+                y1="0"
+                x2="130"
+                y2="70" />
+
+            <!-- Lamp Holder -->
+
+            <rect
+                class="holder"
+                x="120"
+                y="60"
+                width="20"
+                height="18"
+                rx="4" />
+
+            <!-- Lamp Shade -->
+
+            <path
+                class="lamp-shade"
+                d="
+                M45 78
+                C45 15,
+                215 15,
+                215 78
+
+                C215 98,
+                45 98,
+                45 78
+                " />
+
+            <!-- Bulb -->
+
+            <circle
+                class="bulb"
+                cx="130"
+                cy="88"
+                r="13" />
+
+            <!-- Stand -->
+
+            <rect
+                class="lamp-stand"
+                x="124"
+                y="95"
+                width="12"
+                height="150"
+                rx="6" />
+
+            <!-- Bottom Base -->
+
+            <rect
+                class="lamp-base"
+                x="80"
+                y="240"
+                width="100"
+                height="15"
+                rx="8" />
+
+            <!-- Pull Cord -->
+
+            <line
+                class="cord"
+                x1="170"
+                y1="78"
+                x2="170"
+                y2="210" />
+
+            <!-- Pull Bead -->
+
+            <circle
+                class="bead"
+                cx="170"
+                cy="220"
+                r="8" />
+
+            <!-- Drag Area -->
+
+            <circle
+                class="drag-area"
+                cx="170"
+                cy="220"
+                r="30"
+                fill="transparent" />
+
+        </svg>
+
+        <!-- Light Cone -->
+
+        <div class="light-beam"></div>
+
+        <!-- Dust Particles -->
+
+        <div class="particles">
+
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+    </section>
+
+    <!-- Login Card -->
+
+    <section class="login-wrapper">
+
+        <div class="login-card">
+
+            <h1>Welcome Back</h1>
+
+            <p>
+                Sign in to continue
+            </p>
+
+            <div class="input-group">
+
+                <input
+                    id="username"
+                    type="text"
+                    placeholder="Username">
+
+            </div>
+
+            <div class="input-group">
+
+                <input
+                    id="password"
+                    type="password"
+                    placeholder="Password">
+
+            </div>
+
+            <button id="loginBtn">
+
+                Login
+
+            </button>
+
+            <div class="footer-text">
+
+                Made by ManjuNath BJ
+
+            </div>
+
+        </div>
+        </div>
+
+
+    </section>
+
+    <!-- GSAP -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Draggable.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/InertiaPlugin.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

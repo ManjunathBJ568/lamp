@@ -1,0 +1,627 @@
+/*==============================
+Google Font
+==============================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*==============================
+Reset
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    width:100%;
+    height:100vh;
+
+    overflow:hidden;
+
+    background:#0f1116;
+
+    color:#fff;
+
+    transition:background .8s ease;
+
+}
+
+/*==============================
+Background
+==============================*/
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at top left,#1d2230 0%,#0f1116 65%);
+
+    z-index:-5;
+
+    transition:.8s;
+
+}
+
+body.light .background{
+
+    background:
+    radial-gradient(circle at top left,#47412d,#191919 65%);
+
+}
+
+/*==============================
+Container
+==============================*/
+
+.container{
+    width:100%;
+    height:80vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+
+    padding-right:120px;
+}
+
+/*==============================
+Lamp Section
+==============================*/
+
+.lamp-section{
+
+    position:absolute;
+
+    top:0;
+
+    left:70px;
+
+    width:320px;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:flex-start;
+
+    align-items:flex-start;
+
+}
+
+.lamp-svg{
+
+    width:260px;
+
+    overflow:visible;
+
+}
+
+/*==============================
+Lamp Wire
+==============================*/
+
+.ceiling-wire{
+
+    stroke:#8d8d8d;
+
+    stroke-width:0.5;
+
+}
+
+/*==============================
+Holder
+==============================*/
+
+.holder{
+
+    fill:#8f8f8f;
+
+}
+
+/*==============================
+Shade
+==============================*/
+
+.lamp-shade{
+
+    fill:#ece8dc;
+
+    filter:
+    drop-shadow(0 0 6px rgba(0,0,0,.4));
+
+}
+
+/*==============================
+Bulb
+==============================*/
+
+.bulb{
+
+    fill:#8b8b8b;
+
+    transition:.5s;
+
+}
+
+body.light .bulb{
+
+    fill:#ffd85d;
+
+    filter:
+    drop-shadow(0 0 15px #ffd85d)
+    drop-shadow(0 0 35px #ffd85d);
+
+}
+
+/*==============================
+Stand
+==============================*/
+
+.lamp-stand{
+
+    fill:#d2d2d2;
+
+}
+
+/*==============================
+Base
+==============================*/
+
+.lamp-base{
+
+    fill:#aaaaaa;
+
+}
+
+/*==============================
+Pull Cord
+==============================*/
+
+.cord{
+
+    stroke:#ffffff;
+
+    stroke-width:2;
+
+}
+
+.bead{
+
+    fill:#cf9b47;
+
+    cursor:grab;
+
+    transition:.2s;
+
+}
+
+.bead:hover{
+
+    transform:scale(1.15);
+
+}
+
+.drag-area{
+
+    cursor:grab;
+
+}
+
+/*==============================
+Light Beam
+==============================*/
+
+.light-beam{
+
+    position:absolute;
+
+    top:78px;
+
+    left:18px;
+
+    width:260px;
+
+    height:750px;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.8s;
+
+    clip-path:polygon(
+        45% 0,
+        55% 0,
+        100% 100%,
+        0% 100%
+    );
+
+    background:
+    linear-gradient(
+        to bottom,
+        rgba(255,235,170,.75),
+        rgba(255,235,170,.30),
+        rgba(255,235,170,.08),
+        transparent
+    );
+
+    filter:blur(16px);
+
+}
+
+body.light .light-beam{
+
+    opacity:1;
+
+}
+
+/*==============================
+Glow
+==============================*/
+
+body::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:900px;
+
+    height:900px;
+
+    left:-250px;
+
+    top:-150px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle,
+    rgba(255,215,120,.22),
+    transparent 70%);
+
+    opacity:0;
+
+    transition:.8s;
+
+}
+
+body.light::before{
+
+    opacity:1;
+
+}
+/*=========================================
+  LOGIN CARD
+=========================================*/
+
+.login-wrapper{
+    position:relative;
+
+    left:0;
+    top:0;
+
+    transform:none;
+
+    width:420px;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.8s;
+}
+
+body.light .login-wrapper{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.login-card{
+    width:100%;
+    padding:30px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,.45),
+        inset 0 0 0 1px rgba(255,255,255,.05);
+
+    transform:translateY(40px) scale(.92);
+
+    transition:.8s;
+
+}
+
+body.light .login-card{
+
+    transform:translateY(0) scale(1);
+
+}
+
+.login-card h1{
+
+    font-size:32px;
+
+    font-weight:600;
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    color:#d4d4d4;
+
+    margin-bottom:35px;
+
+}
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    font-size:16px;
+
+    transition:.35s;
+
+}
+
+.input-group input::placeholder{
+
+    color:#cfcfcf;
+
+}
+
+.input-group input:focus{
+
+    background:rgba(255,255,255,.15);
+
+    box-shadow:
+    0 0 12px rgba(255,220,120,.35);
+
+}
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(
+    135deg,
+    #ffb347,
+    #ff9800);
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(255,170,50,.35);
+
+}
+
+.footer-text{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#bbbbbb;
+
+    font-size:14px;
+
+    letter-spacing:1px;
+
+}
+
+/*=========================================
+  PARTICLES
+=========================================*/
+
+.particles{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    opacity:0;
+
+    transition:.6s;
+
+}
+
+body.light .particles{
+
+    opacity:1;
+
+}
+
+.particles span{
+
+    position:absolute;
+
+    width:4px;
+
+    height:4px;
+
+    background:white;
+
+    border-radius:50%;
+
+    opacity:.35;
+
+    animation:floatParticle linear infinite;
+
+}
+
+.particles span:nth-child(1){left:90px;top:150px;animation-duration:8s;}
+.particles span:nth-child(2){left:120px;top:240px;animation-duration:10s;}
+.particles span:nth-child(3){left:150px;top:300px;animation-duration:7s;}
+.particles span:nth-child(4){left:200px;top:350px;animation-duration:9s;}
+.particles span:nth-child(5){left:130px;top:420px;animation-duration:12s;}
+.particles span:nth-child(6){left:180px;top:500px;animation-duration:8s;}
+.particles span:nth-child(7){left:80px;top:560px;animation-duration:11s;}
+.particles span:nth-child(8){left:220px;top:450px;animation-duration:9s;}
+.particles span:nth-child(9){left:170px;top:260px;animation-duration:13s;}
+.particles span:nth-child(10){left:110px;top:620px;animation-duration:10s;}
+.particles span:nth-child(11){left:210px;top:560px;animation-duration:8s;}
+.particles span:nth-child(12){left:150px;top:700px;animation-duration:14s;}
+
+/*=========================================
+  ANIMATIONS
+=========================================*/
+
+@keyframes floatParticle{
+
+    from{
+
+        transform:
+        translateY(0)
+        scale(.5);
+
+        opacity:0;
+
+    }
+
+    50%{
+
+        opacity:.45;
+
+    }
+
+    to{
+
+        transform:
+        translateY(-180px)
+        scale(1.2);
+
+        opacity:0;
+
+    }
+
+}
+
+/*=========================================
+  RESPONSIVE
+=========================================*/
+
+@media(max-width:900px){
+
+    .lamp-section{
+
+        left:15px;
+
+        transform:scale(.85);
+
+    }
+
+    .login-wrapper{
+
+        left:280px;
+
+        width:360px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .lamp-section{
+
+        left:50%;
+
+        transform:
+        translateX(-50%)
+        scale(.8);
+
+    }
+
+    .login-wrapper{
+
+        left:50%;
+
+        top:72%;
+
+        width:90%;
+
+        transform:translate(-50%,-50%);
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .login-card{
+
+        padding:30px 25px;
+
+    }
+
+    .login-card h1{
+
+        font-size:28px;
+
+    }
+
+}
